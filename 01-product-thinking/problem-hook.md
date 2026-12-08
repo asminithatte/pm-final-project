@@ -1,21 +1,14 @@
 # Problem Hook & Value Proposition (Module 1)
 
-> **Module 1 · ★ Deliverable 1.** Repo file `01-product-thinking/problem-hook.md`, part of your submission.
-> Do the lab in the **Module 1 · Lab 2 Guide** (linked from the Module 1 deck), then click **Copy as Markdown** and paste over this file, or click **Download .md** and upload the file here. Commit it either way.
-> It becomes the **Problem, Value & Hypothesis** slide of your Module 6 final deck. (Your Module 1 · Lab 1 discovery map lands in `strategic-map.md`.)
-> If we do nothing for 12 months, the company will…
-> The user is currently forced to…
-> We must solve [business risk] by addressing [user pain]…
-> For **[who]**, we will **[value]** because **[urgent why]**.
-
 ## Responses
-- **Chosen path (StreamLine, RouteLogic or your own):** _(not filled in)_
-- **Strategic crisis: if the company does nothing for 12 months, what happens to its market position?:** _(not filled in)_
-- **Moment of misery: what is the user doing outside the product because it is not serving them?:** _(not filled in)_
-- **Problem hook: the business risk and user pain in one urgent sentence:** _(not filled in)_
-- **Value proposition: the new value of your initiative, and why it is urgent to launch now:** _(not filled in)_
+- **Chosen path, which scenario are you committing to? (StreamLine or RouteLogic, or your own):** B2B: RouteLogic, the Velocity initiative
+- **Strategic crisis, based on the brief, if the company does nothing for 12 months, what happens to its market position?:** If we do nothing for 12 months, the company will lose its largest enterprise account to the leaner competitor. That loss becomes the proof point rivals use against us. The people who actually use the product daily (dispatchers and fleet coordinators) will keep drifting to workarounds, so our usage numbers will keep falling. We will stop being the system of record for operations and become a back-office reporting tool. Renewals will then be judged on price rather than power, and competitors will own the real-time coordination layer that brings customers in.
+- **Moment of misery, what is the user likely doing outside the product (Google, spreadsheets, a competitor) because your tool isn’t serving them?:** The user is currently forced to run live dispatch from a spreadsheet, a group chat or texts, and phone calls. A dispatcher reroutes a late driver, reassigns a stop, or answers "where is my truck?" in seconds outside RouteLogic. The product takes too many clicks, buries the fleet view under compliance and finance menus, and makes them hunt for the one action they need. They log back in later only to do the paperwork.
+- **Problem hook, summarize the business risk and user pain into one urgent sentence.:** We must solve the loss of our largest enterprise account and the erosion of daily usage by addressing the frontline coordinators who lose critical minutes in a cluttered, admin-heavy tool and have moved their real work outside it.
+- **Value proposition, based on the proposed initiative (Spotlight or Velocity), what is the new value and why is it urgent to launch now?:** For the dispatchers and fleet coordinators who run time-sensitive operations every day, we will deliver a fast, focused core workspace of live fleet view, rerouting and assignment. Compliance, finance and other enterprise capabilities stay available but out of the way (role-based, progressively disclosed). This is urgent now because our largest account is trialing a leaner competitor. Each quarter of delay deepens frontline abandonment and makes the "administrative burden" label harder to shake.
 
 ## Cold-read your own hook
-- **Is the business risk high enough to justify a new initiative?:** _(not filled in)_
-- **Is the moment of misery a systemic problem or an edge case?:** _(not filled in)_
-- **Does the value proposition remove the obstacle you identified?:** _(not filled in)_
+- **Is the business risk high enough to justify a new initiative, a high-stakes threat, or a minor inconvenience?:** It is high-stakes. The hook names a concrete loss (our largest enterprise account, now trialing a competitor). It also names a leading indicator (daily frontline usage falling). A board can act on both. The weak spot is that it never gives a number. Adding one, such as the account's share of ARR or the percentage drop in dispatcher usage, would turn "serious" into "can't ignore." Without it, a skeptic might say "one account is a sales problem, not a product initiative."
+- **Is the moment of misery a systemic problem or just an edge case?:** It is systemic. The brief says the 95% who use the product daily struggle with it, so this is the core workflow rather than a rare scenario. Dispatchers leave the product for spreadsheets, group chats and phone calls during their most time-sensitive work, and that happens every shift. The risk is that my answer is generalized from the brief. To make it persuasive, I'd back it with real evidence, such as session recordings, a count of clicks to reroute a stop, or interview quotes showing how often the workaround happens.
+- **Does the value proposition actually remove the obstacle you identified, or is it a generic feature?:** It removes the obstacle, with one caveat. It targets the exact friction (admin clutter blocking live fleet work) with a specific fix: a focused core workspace for live fleet view, rerouting and assignment, with enterprise features moved out of the way by role. "Faster, simpler" would be generic, and this isn't that. It still needs a measurable promise, for example "reroute a delivery in under 10 seconds" or "3 clicks from login to live fleet view." The urgency also leans on the competitor trial, so it should say what we lose if we miss that account's decision date.
+
