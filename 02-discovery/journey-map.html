@@ -1,0 +1,54 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Future state journey: Delivery driver</title>
+<style>
+:root{--ink:#03183c;--blue:#0062ff;--navy:#00358e;--bg:#edf4ff;--line:#c9dcff}
+*{box-sizing:border-box}body{margin:0;background:var(--bg);font-family:Roboto,Arial,sans-serif;color:var(--ink)}
+.page{width:1440px;max-width:100%;margin:0 auto;background:#fff;padding:48px 56px 40px;display:flex;flex-direction:column;gap:28px}
+.eyebrow{font-size:13px;font-weight:500;letter-spacing:.14em;text-transform:uppercase;color:var(--blue)}
+h1{margin:6px 0 10px;font-family:Georgia,serif;font-weight:400;font-size:44px;line-height:50px;color:var(--navy);max-width:1100px}
+.sub{margin:0;font-size:17px;line-height:26px;font-weight:300;max-width:1080px}
+.persona{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}
+.persona div{background:var(--bg);border-radius:10px;padding:14px 16px;font-size:14px;line-height:21px}
+.persona b{display:block;font-size:11px;letter-spacing:.12em;text-transform:uppercase;color:var(--blue);margin-bottom:4px}
+.track{position:relative;display:grid;grid-template-columns:repeat(4,1fr);gap:18px;padding-top:42px}
+.track:before{content:"";position:absolute;top:42px;left:6%;right:6%;z-index:0;height:3px;background:var(--line)}
+.track:after{content:"";position:absolute;top:42px;left:6%;width:88%;z-index:0;height:3px;background:linear-gradient(90deg,var(--blue),var(--navy))}
+.card{position:relative;z-index:1;background:#fff;border:1px solid var(--line);border-radius:12px;padding:46px 18px 16px}
+.num{position:absolute;top:-22px;left:18px;width:44px;height:44px;border-radius:50%;background:var(--blue);color:#fff;font-weight:500;font-size:20px;display:flex;align-items:center;justify-content:center;border:4px solid #fff;z-index:1}
+h3{margin:0 0 10px;font-family:Georgia,serif;font-weight:400;font-size:22px;color:var(--navy)}
+.lbl{font-size:11px;font-weight:500;letter-spacing:.1em;text-transform:uppercase;color:var(--blue);margin:10px 0 3px}
+.card p{margin:0;font-size:14px;line-height:20px}.card ul{margin:0;padding-left:16px;font-size:14px;line-height:20px}.card li{margin-bottom:4px}
+.src{margin-top:12px;font-size:11px;color:#5b6b85;border-top:1px dashed var(--line);padding-top:8px}
+h2{margin:0 0 12px;font-family:Georgia,serif;font-weight:400;font-size:26px;color:var(--navy)}
+.advs{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}
+.adv{background:var(--navy);color:#fff;border-radius:12px;padding:18px 20px;display:flex;flex-direction:column;gap:6px;font-size:14px;line-height:21px}
+.adv b{font-size:17px}.why{font-size:14px;line-height:21px;margin-top:10px}
+@media(max-width:900px){.persona,.track,.advs{grid-template-columns:1fr}.track:before,.track:after{display:none}.page{padding:24px 16px}h1{font-size:30px;line-height:36px}}
+</style></head><body><main class="page">
+<header><div class="eyebrow">Future state journey · Delivery driver · RouteLogic Velocity</div>
+<h1>Every stop closed in one tap, so the route never stops moving</h1>
+<p class="sub">Strategy: reclaim operational simplicity by stripping away legacy noise, so the tool is the fastest way to do everyday work. Compliance, finance and enterprise features stay available, role-based and out of the way.</p></header>
+<div class="persona">
+<div><b>Persona</b>A delivery driver on daily multi-stop routes who closes stops one-handed at the doorstep.</div>
+<div><b>Goal</b>Complete each delivery in seconds and keep the route moving without leaving the app.</div>
+<div><b>Friction today</b>Marking a stop delivered takes 3 taps across 3 screens, and Start Route is buried, so Diego texts his dispatcher.</div></div>
+<div class="track"><section class="card"><div class="num">1</div><h3>Start focused</h3>
+<div class="lbl">User action</div><p>Opens app → sees Start Route and today&#x27;s stops immediately.</p>
+<div class="lbl">Internal state</div><p>Ready → begins the shift in seconds, not menus.</p>
+<div class="lbl">Pain point addressed</div><ul><li>Start Route moves to the front → no hunting through features.</li><li>Admin tools recede by role → noise stops blocking daily work.</li></ul>
+<div class="src">BUG-2079 · UXR-11 · UXR-08</div></section><section class="card"><div class="num">2</div><h3>Stay on route</h3>
+<div class="lbl">User action</div><p>Drives the cached route → stop list loads, even without signal.</p>
+<div class="lbl">Internal state</div><p>Confident → leaves the paper manifest and screenshots behind.</p>
+<div class="lbl">Pain point addressed</div><ul><li>Stop list caches offline → rural routes no longer go blank.</li><li>Long routes stay stable → no lost stops mid-route.</li></ul>
+<div class="src">BUG-2050 · BUG-2031 · UXR-06 · UXR-03</div></section><section class="card"><div class="num">3</div><h3>Deliver in one tap</h3>
+<div class="lbl">User action</div><p>Taps once at the doorstep → the stop closes, one-handed.</p>
+<div class="lbl">Internal state</div><p>In flow → trusts the app, stops texting the dispatcher.</p>
+<div class="lbl">Pain point addressed</div><ul><li>One tap replaces three screens → no off-platform confirmation texts.</li><li>Closing stops takes seconds → the route keeps moving.</li></ul>
+<div class="src">BUG-2055 · UXR-01</div></section><section class="card"><div class="num">4</div><h3>Confirm and sync</h3>
+<div class="lbl">User action</div><p>Photo proof queues and retries → driver sees a clear success message.</p>
+<div class="lbl">Internal state</div><p>Assured → moves to the next stop without re-checking.</p>
+<div class="lbl">Pain point addressed</div><ul><li>Uploads retry automatically → no more retaking photos three times.</li><li>Status syncs live → dispatcher&#x27;s board matches the doorstep.</li></ul>
+<div class="src">BUG-2061 · BUG-2072 · UXR-07 · UXR-09</div></section></div>
+<div><h2>3 competitive advantages over the manual workaround</h2><div class="advs"><div class="adv"><b>1. Faster than a text</b><span>One tap logs and shares the delivery → no typing, no waiting.</span></div><div class="adv"><b>2. One source of truth</b><span>Live, timestamped status replaces texts and paper → everyone acts on the same facts.</span></div><div class="adv"><b>3. Work that counts</b><span>Every action stays in-platform → reporting, audit and renewal value improve.</span></div></div>
+<p class="why"><b>Why now:</b> our largest account is trialing a leaner competitor, and each quarter of delay deepens frontline abandonment.</p></div>
+</main></body></html>
